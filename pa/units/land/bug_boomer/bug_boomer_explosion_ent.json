@@ -2,7 +2,8 @@
     "recon": {
         "observable": {
             "layer": "surface_and_air",
-            "sphere_radius": 15
+            "sphere_radius": 15,
+            "ignore_radar": true
         }
     },
     "spawn_response": {
